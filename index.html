@@ -120,8 +120,6 @@ ul.tight{margin:8px 0;padding-left:18px} ul.tight li{margin:4px 0}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:11px 18px;border-radius:999px;font-weight:700;text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--char)}
 .btn.primary{background:var(--green);color:#fff;border-color:var(--green)}
 .btn.amber{background:var(--amber);color:#231a00;border-color:var(--amber)}
-.url-note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:.85rem;color:var(--muted);margin-top:16px;word-break:break-all}
-.url-note code{color:var(--char);font-weight:600}
 </style>
 </head>
 <body>
@@ -337,7 +335,6 @@ function renderProject(p){
     heroMedia+
     '<div class="project-card"><div class="cols"><div><h2>You will need</h2><ul class="needs-list">'+needs+'</ul><p class="aff-note">Linked items go straight to that product’s page on Amazon UK. As an Amazon Associate, ProperDIYProjects earns from qualifying purchases, at no extra cost to you. Items with no link are things you source free, reuse, are likely to already have, or need to choose to suit your own room, colour or wall type.</p></div><div><h2>Step by step</h2><ol>'+steps+'</ol></div></div>'+
     '<div class="tip"><strong>Proper tip:</strong> '+p.tip+'</div>'+
-    '<div class="url-note">This project’s own page: <code>#/projects/'+p.slug+'</code> — use this link for its Pinterest pin, so the pin lands straight on this guide.</div>'+
     '<div class="page-actions"><a class="btn primary" href="#projects">← Back to all projects</a><a class="btn" href="#disclosure">Affiliate Disclosure</a></div>'+
     '</div>'+
     '<div class="proj-nav"><a href="'+projectUrl(prev)+'"><small>← Previous project</small><strong>'+prev.t+'</strong></a><a class="next" href="'+projectUrl(next)+'"><small>Next project →</small><strong>'+next.t+'</strong></a></div>';
